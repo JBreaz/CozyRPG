@@ -1,0 +1,9 @@
+[9772:9968:0119/131014.138:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[9772:9968:0119/131014.662:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[25916:25920:0119/131034.033:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-391C422292E30F706ED3DBE01FE32825 will be ignored
+[9772:2956:0119/131036.779:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[9772:2956:0119/232203.440:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[9772:2956:0119/235314.679:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[9772:2956:0119/235401.434:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[9772:9968:0120/001545.560:ERROR:device_event_log_impl.cc(196)] [00:15:45.535] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+[9772:9968:0120/001604.258:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.

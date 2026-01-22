@@ -1,0 +1,5 @@
+[35176:3256:0122/105633.978:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[35176:3256:0122/105634.110:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[5636:26728:0122/105647.057:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-A903C3D05E4E2ABD761D934AF76FB44E will be ignored
+[35176:30472:0122/105650.822:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[35176:3256:0122/105758.286:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.

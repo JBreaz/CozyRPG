@@ -1,0 +1,6 @@
+[57492:64172:0117/144616.745:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[57492:64172:0117/144616.920:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[59816:52812:0117/144629.564:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-FF932ECB6745BB8D161C90C775EEED5F will be ignored
+[57492:64172:0117/161111.667:ERROR:device_event_log_impl.cc(196)] [16:11:11.651] USB: usb_service_win.cc:308 SetupDiEnumDeviceInterfaces: No more data is available. (0x103)
+[57492:64172:0117/161111.667:ERROR:device_event_log_impl.cc(196)] [16:11:11.653] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+[57492:64172:0117/161111.719:ERROR:device_event_log_impl.cc(196)] [16:11:11.706] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
